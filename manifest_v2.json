@@ -1,0 +1,64 @@
+{
+  "item": {
+    "id": "com.test.kernpinball",
+    "restype": "quick_app",
+    "name": "霓虹弹球",
+    "description": "《Kern Pinball · 霓虹弹球》是一款专为小米手环打造的原生街机弹球游戏。游戏采用 Kern 引擎 AOT 原生渲染，在竖屏上还原霓虹街机台、缓冲柱、标靶、连击倍率与奖励球。点按屏幕即可发射，左右按住屏幕即可控制挡板；游戏支持 3 球或 5 球模式、辅助瞄准、最高分与战绩统计，并支持本地存档。1.8.0 版本加入了 16 种街机音效、8 秒循环 BGM 和蓝牙耳机播放，同时完善了页面切换、按钮按压与弹球动效，并适配小屏机型。\n\n​\n- 适配机型与固件：\n​\n- 小米手环 9 Pro： 3.1.190 \n​\n- 小米手环 10 / NFC： 3.1.33 \n​\n- 小米手环 10 Pro： 3.101.043 \n​\n- 小米手环 11 / NFC： 4.100.179 、 4.100.211 \n​\n- 安装方式：使用 AstroBox 或 Kern 调试助手推送  .rpk  即可安装",
+    "preview": [
+      "media/1798551478148.png",
+      "media/1798551478182.png",
+      "media/1798551479772.png"
+    ],
+    "icon": "media/1798551789308.webp",
+    "cover": "media/1798550972593.png",
+    "author": [
+      {
+        "name": "play3",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "1.8.0",
+      "file_name": "downloads/霓虹弹球.rpk",
+      "versionCode": 13
+    },
+    "xmb10": {
+      "version": "1.8.0",
+      "file_name": "downloads/霓虹弹球.rpk",
+      "versionCode": 13
+    },
+    "xmb10p": {
+      "version": "1.8.0",
+      "file_name": "downloads/霓虹弹球.rpk",
+      "versionCode": 13
+    },
+    "xmb9p": {
+      "version": "1.8.0",
+      "file_name": "downloads/霓虹弹球.rpk",
+      "versionCode": 13
+    },
+    "xmb11": {
+      "version": "1.8.0",
+      "file_name": "downloads/霓虹弹球.rpk",
+      "versionCode": 13
+    },
+    "xmb11nfc": {
+      "version": "1.8.0",
+      "file_name": "downloads/霓虹弹球.rpk",
+      "versionCode": 13
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    }
+  }
+}
